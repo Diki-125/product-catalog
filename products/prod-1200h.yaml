@@ -1,0 +1,27 @@
+status: active
+model: "XZHD-1200H"
+name: "Rotary Hydrogen Decrepitation Furnace (Mass Production)"
+tagline: "Feeding and Discharging Trial Process & Results for the First Unit at Shin-Etsu (Japan)"
+image: "images/prod-1200h.png"
+
+description: >
+  The reactor vessel utilizes internal helical flights welded directly onto its inner
+  wall for material feeding and discharging, achieving loading and unloading simply
+  through forward and reverse rotation of the reactor. Driven by this helical
+  conveying action, the material discharges completely with zero residue, while
+  ensuring more uniform hydrogen absorption and desorption. Shin-Etsu (Japan)
+  first-unit 8-cycle trial resulted in only 0.01 kg total material loss.
+
+features:
+  - "Available in Standard Type and Explosion-Proof Type configurations"
+  - "Internal helical flights welded directly to inner wall for forward/reverse feeding & discharging with zero residue"
+  - "Shin-Etsu (Japan) 8-cycle trial: Batch1 200->199.95 kg (-0.05), Batch2-6 199.95 kg, Batch7 199.95->199.94 kg (-0.01), Batch8 199.94 kg, tapping +0.05 kg, total loss 0.01 kg"
+  - "Vessel drawing: ø900 mm vessel, ø290 mm port, 2001+-1 mm (748+748), total 3521.5 mm; effective volume 1.27 m3 (ø900 x 2000 mm), area 1.8 m2"
+
+specs:
+  - ["Category", "Mass-Production Hydrogen Decrepitation Furnace"]
+  - ["Configurations", "Standard Type | Explosion-Proof Type"]
+  - ["Trial Result (8 Cycles)", "Total loss 0.01 kg (Batch1 200->199.95 kg, Batch2-6 199.95 kg, Batch7-8 199.94 kg, tap +0.05 kg)"]
+  - ["Vessel Drawing Dims", "ø900 mm | ø290 mm | 2001+-1 mm (748+748) | Total 3521.5 mm | Wall/plate 12/14/15/25 mm"]
+  - ["Effective Volume", "ø900 mm x 2000 mm = 1.27 m3"]
+  - ["Cross-Sectional Area", "900 mm x 2000 mm = 1.8 m2"]

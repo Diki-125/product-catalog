@@ -1,0 +1,27 @@
+status: active
+model: "XZHD-50H"
+name: "Rotary Hydrogen Decrepitation Furnace (Experimental)"
+tagline: "Experimental equipment for NdFeB hydrogenation and dehydrogenation with zero-oxygen-increase sealed discharge"
+image: "images/prod-50h.png"
+
+description: >
+  Experimental rotary hydrogen decrepitation furnace designed for NdFeB hydrogenation
+  and dehydrogenation trials. Features dual pressure protection, dual temperature control,
+  leakage warning, and sealed high-temperature discharging to control oxygen pickup.
+
+features:
+  - "Rated loading capacity: 50 kg | Max working temperature: 600 °C"
+  - "SUS304 reactor vessel (10 mm wall, ø325 mm x 890 mm outer tube), rated for 1,500 heats"
+  - "Ultimate vacuum: 5 x 10^-1 Pa | Leak rate: <= 3 Pa/h (cold, empty) | Working pressure: -0.1 to 0.096 MPa"
+  - "Heating power: 35 kVA (35 kW external split half-furnace) | Speed: 0-15 rpm (0-50 Hz VFD)"
+  - "Cooling from 600 °C to 100 °C in <= 4 h (natural/air above 300 °C, water below 300 °C)"
+
+specs:
+  - ["Category", "Experimental Series — Rotary Hydrogen Decrepitation Furnace"]
+  - ["Rated Capacity", "50 kg"]
+  - ["Max Working Temp.", "600 °C (Control accuracy <= +-5 °C, ramp 0-25 °C/min empty)"]
+  - ["Reactor Vessel", "SUS304, 10 mm wall, ø325 x 890 mm outer tube, 1,500 heats warranty"]
+  - ["Vacuum & Pressure", "Ultimate 5 x 10^-1 Pa | Leak <= 3 Pa/h | -0.1 to 0.096 MPa"]
+  - ["Heating & Drive", "35 kVA (35 kW split furnace) | 0-15 rpm VFD | Magnetic fluid seal"]
+  - ["Vacuum Pump Unit", "DRV90 rotary vane pump + BSJ-150L Roots blower"]
+  - ["Utilities & Footprint", "380V (+-10%) 3-phase 60Hz 50 kVA | Water <= 25 °C, >= 0.2 MPa, 4 m3/h max | 6000 x 7000 mm"]

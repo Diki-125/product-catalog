@@ -1,0 +1,22 @@
+model: ZCY290QB/D-15
+name: All-Electric Cylinder Forming Press
+status: active
+layout: compact
+tagline: Precision magnetic field forming for cylindrical magnetic materials with single-operator efficiency
+image: images/prod-3.png
+
+description: >
+  Primarily designed for the magnetic field forming of cylindrical magnetic materials.
+  The system mainly consists of a main press unit, an electrical control cabinet,
+  automatic feeding and unloading devices, and a sealed chamber, requiring only a single
+  operator per press to arrange material boxes or load rubber molds.
+
+specs:
+  - [Upper / Lower Cylinders, "Upper: 250 mm | Lower: 200 mm (150 kN)"]
+  - [Pole & Convergence, "290 mm | 290 × 80 mm (Inclined)"]
+  - [Pole Spacing & Field, "140–200 mm | ≥ 2.0 T (at 50 mm gap)"]
+  - [Magnetization System, "IGBT Power (0–100 A Mag / 0–20 A Demag)"]
+  - [Cooling & Pressing, "Oil/Water Cooling | Position-Controlled Bidirectional"]
+  - [Cycle & Demolding, "27–33 s/mold | Proportional Control (Optional)"]
+  - [Applicable Products, "Φ4–15 mm cylindrical magnets | Open MES port"]
+  - [Dimensions (L×W×H), "5,500 × 3,200 × 2,800 mm"]

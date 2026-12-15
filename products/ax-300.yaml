@@ -1,0 +1,28 @@
+model: ZCY375DC/SD-40T & 60T / ZCY450DC/SD-40T & 60T
+name: Automatic Magnetic Field Forming Presses
+status: active
+tagline: High-speed automated magnetic field forming for block, cylindrical, and custom-shaped magnets
+image: images/prod-2.png
+
+description: >
+  Designed for high-speed forming of block, cylindrical, and custom-shaped magnets.
+  Automates release-agent spraying, powder weighing, filling, and pressing—requiring
+  only a single operator for front-chamber vacuum packaging.
+
+features:
+  - "High Cycle Speed (20–35 s/cycle): IGBT magnetizing/demagnetizing power with single-operator efficiency"
+  - "Proportional Servo Ejection: Independent upper and lower cylinder speed control for crack-free demolding"
+  - "Low Nitrogen Usage (~6 m³/h): Proportional oxygen purging keeps chamber oxygen stably below 200 ppm"
+  - "30-Minute Mold Changeover: Fully compatible with molds from existing semi-automatic and manual presses"
+  - "Isolated Rear & Cast-Al Front: Rear powder chamber opens independently for maintenance; durable cast-aluminum vacuum sealer prevents chamber cracking; front digital display monitors real-time powder weight"
+
+specs:
+  - [Drive Variants, "DC: All-Electric Servo | SD: Hydraulic Servo"]
+  - [Cylinder Stroke, "Upper: 300 mm | Lower: 250 mm"]
+  - [Rated Force, "400 kN (DC) / 300 kN (SD) on 40T; 600 kN on 60T"]
+  - [Pole / Convergence, "375 mm / 250 mm (ZCY375) | 450 mm / 300 mm (ZCY450)"]
+  - [Pole Gap Range, "150 – 240 mm"]
+  - [Magnetic Field, "> 1.7 T (80 mm gap) | > 2.0 T (50 mm gap)"]
+  - [Magnetizing Power, "IGBT (0–170 A Mag / 0–20 A Demag)"]
+  - [Weighing & Cycle, "Max 1,500 g (±1.5 g) | 20 – 35 sec / cycle"]
+  - [Dimensions (SD), "375-40T: 3,934 × 2,305 × 2,944 mm | 375-60T: 4,460 × 1,873 × 3,306 mm | 450-40T: 3,934 × 2,305 × 2,944 mm | 450-60T: Custom per design"]

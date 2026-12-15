@@ -1,0 +1,34 @@
+model: ZCY375YSD-40T / ZCY375YDC-40T
+name: One-Step Forming Press Production Line
+status: active
+tagline: Dual-press automated line for one-step rare-earth permanent magnet forming
+image: images/prod-1.png
+
+description: >
+  Specialized automated forming production line engineered for one-step precision forming of
+  rare-earth permanent magnets (non-isostatic pressing products), integrating dual automatic
+  presses, graphite boat handling, and AGV material transfer.
+
+features:
+  - "Dual-Press Automated Line: Two auto forming presses with graphite boats, auto stacking & boat buffering"
+  - "Full Cycle Automation: Precision powder weighing (±1.5 g), filling, bidirectional pressing & unloading"
+  - "High Green Density (4.3 g/cm³): Bidirectional synchronous pressing with protective ejection"
+  - "Ultra-Low Oxygen (<100 ppm): Auto oxygen control minimizes nitrogen usage and protects powder"
+  - "30 Process Recipes & MES Link: Up to 30 mold/material recipes per press with bidirectional MES ports"
+
+specs:
+  - [Upper / Lower Cylinder Specs, "YSD: Upper G140/90-300, Lower G140/90-250 | YDC: Upper 300, Lower 250 mm"]
+  - [Rated Pressing Force, "300 kN (YSD) | 400 kN (YDC)"]
+  - [Pole Diameter / Convergence, "375 mm / 250 mm"]
+  - [Pole Gap Adjustment, "150 – 240 mm (Adjustable)"]
+  - [Magnetic Field Strength, "> 1.7 T at 80 mm gap | > 2.0 T at 50 mm gap"]
+  - [Drive / Pressure System, "YSD: 2x Hydac 32 mL + 2x 15 kW servos | YDC: Servo Motors (31 kW / 17 kW)"]
+  - [Magnetizing Power Supply, "IGBT magnetizing/demagnetizing power (grid-friendly)"]
+  - [Magnetizing / Demag Current, "0 – 170 A (Adjustable) / 0 – 20 A (Adjustable)"]
+  - [Cooling & Pressing Mode, "Oil cooling | YSD: Dual-pump equal-pressure | YDC: Dual-servo equal-pressure"]
+  - [Pressure & Weighing Accuracy, "±0.1 MPa | Max 1,500 g (±1.5 g accuracy)"]
+  - [Guide Pillar & Demolding, "Auto timed grease pump | Patented proportional stress control"]
+  - [Production Cycle & MES, "40 – 50 sec / cycle | Open MES communication interface"]
+  - [Applicable Products, "Block magnets & large cylindrical magnets"]
+  - [Overall Dimensions (L×W×H), "3,934 × 2,105 × 2,944 mm (YSD) | Custom (YDC)"]
+

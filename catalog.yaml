@@ -1,0 +1,56 @@
+# ==================================================
+# catalog.yaml — 这一期手册的“目录清单”
+# 收录哪些产品、分在哪一类、按什么顺序，都只在这里决定。
+#
+#  · 新增产品：先在 products/ 建好文件，再把编号加到下面对应的分类里
+#  · 这一期暂不收录：在那一行前面加 #
+#  · 调整顺序：上下移动那一行
+#  · 产品编号 = products/ 里的文件名（只用小写字母、数字、连字符）
+# ==================================================
+
+title: Product Catalog
+subtitle: Automation Equipment for Industrial Production
+company: Jiangxi Kaiyuan Automation Equipment Co. Ltd.
+edition: "2027"
+
+# 封底联系方式：左边是标签，右边是内容，想加几行都可以
+contact:
+  Address: No. 15, Yejin Road, Shuixi Industrial Park,
+      Shuixi Town, Zhanggong District, Ganzhou City, Jiangxi, China
+
+  Phone: + 86 0797-8304789
+  Email: sales@magwaytech.com
+  Website: www.magwaytech.com
+
+categories:
+  - name: Pressing Equipment
+    intro: >
+      One or two sentences introducing this product line and the
+      production problems it solves.
+    products:
+      - ax-200
+      - ax-300
+      - ax-500
+      - bx-100        # draft：只在审核版出现
+
+  - name: Material Handling
+    intro: >
+      One or two sentences introducing this product line.
+    products:
+      - bx-150        # retired：已淘汰，会被自动跳过
+  - name: Experimental Series
+    intro: >
+      Laboratory and R&D hydrogen decrepitation and magnetic field forming equipment,
+      covering the XZHD-50H rotary furnace and ZCY195LB/D-80 electric press.
+    products:
+      - exp-50h
+      - exp-195
+
+  - name: Mass-Production Hydrogen Decrepitation Furnaces
+    intro: >
+      High-capacity rotary hydrogen decrepitation and dehydrogenation furnaces for
+      continuous industrial production, including XZHD-1200H, XZHD-1600H, and XZHD-1800H.
+    products:
+      - prod-1200h
+      - prod-1600h
+      - prod-1800h

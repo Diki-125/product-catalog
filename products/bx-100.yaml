@@ -1,0 +1,23 @@
+model: ZCY-550DC-40T
+name: All-Electric Parallel Press
+status: active
+layout: compact
+continue-page: true
+tagline: High-automation parallel pressing for large disc, ring, and square block magnets
+image: images/prod-4.png
+
+description: >
+  Primarily designed for magnetic-field forming of large disc-shaped and ring-shaped
+  magnetic products. Featuring a main press unit, electrical control cabinet, auto feeding,
+  unloading device, and sealed chamber, only two operators are needed for pressing and
+  downstream packaging to simplify production management.
+
+specs:
+  - [Main / Side Cylinders, "Upper: 200 mm, 400 kN | Side: 250 mm, 400 kN"]
+  - [Rear Ejector & Pole, "600 mm (50 kN) | Pole: 550 mm / Closing: 450 mm"]
+  - [Pole Gap & Field, "50–200 mm | > 1.7 T (80 mm) / > 2.0 T (50 mm)"]
+  - [Magnetization System, "IGBT Power (0–170 A Mag / 0–20 A Demag)"]
+  - [Cooling & Pressing, "Oil Cooling | Simultaneous Bidirectional Equal-Pressure"]
+  - [Accuracy & Cycle, "±0.1 MPa | 1,500 g (±1.5 g) | 40–50 s/mold"]
+  - [Applicable Products, "Large discs, rings, square blocks | Open MES port"]
+  - [Lubrication System, "Auto timed & metered grease lubrication"]

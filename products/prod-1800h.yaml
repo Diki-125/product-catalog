@@ -1,0 +1,27 @@
+status: active
+model: "XZHD-1800H"
+name: "Rotary Hydrogen Decrepitation Furnace (Mass Production)"
+tagline: "1,800 kg single-charge horizontal rotary furnace with internal helical flights and 2 m3 effective volume"
+image: "images/prod-1800h.png"
+
+description: >
+  High-automation horizontal rotary hydrogen decrepitation and dehydrogenation
+  furnace with no tilting required and standalone rail-mounted filter for spacious
+  operation and cleaning clearance. Internal helical flights welded directly to the
+  inner wall enable forward/reverse loading and discharging with zero residue,
+  uniform gas-solid contact, and fast cooling for NdFeB and titanium alloys.
+
+features:
+  - "Single charging capacity: 1,800 kg | Dehydrogenation temperature: 550-600 °C"
+  - "Slide valve vacuum pump: HGL-150 | Roots blower: ZJP-600 | Ultimate vacuum: 0.1 Pa | Pressure rise rate: 1.5 Pa/h"
+  - "Heating: 110 kW external half-shell furnace | VFD rotary drive: 7.5 kW gear reducer, 0-15 rpm | Max pressure: 0.096 MPa"
+  - "Reactor vessel drawing: ø1400 mm, 1363.7+-1 mm (600+25+25), total 2879.5+-1 mm; effective volume 2 m3 (ø1400 x 1300 mm), area 1.82 m2"
+
+specs:
+  - ["Category", "Mass-Production Hydrogen Decrepitation Furnace"]
+  - ["Single Charging Capacity", "1,800 kg"]
+  - ["Dehydrogenation Temp.", "550-600 °C (110 kW external half-shell furnace)"]
+  - ["Vacuum & Pressure", "Ultimate 0.1 Pa | Rise <= 1.5 Pa/h | Max 0.096 MPa | HGL-150 + ZJP-600"]
+  - ["Drive & Cooling", "7.5 kW VFD gear reducer (0-15 rpm) | Hydraulic platform + auto lifting water tank"]
+  - ["Feeding & Discharging", "Feeding (opt.): (1) Vibratory (2) Screw (3) Sealed vibratory | Magnetic fluid sealed discharge"]
+  - ["Vessel & Drawing", "Effective ø1400 x 1300 mm = 2 m3 | Area 1400 x 1300 = 1.82 m2 | Drawing ø1400 / 2879.5+-1 mm"]

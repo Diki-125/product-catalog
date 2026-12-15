@@ -1,0 +1,29 @@
+status: active
+model: "ZCY195LB/D-80"
+name: "Magnetic Field Forming Press (Experimental Electric Press)"
+tagline: "Magnetic field compaction of square and cylindrical magnetic materials for small-batch, multi-variety R&D"
+image: "images/prod-195.png"
+
+description: >
+  Used for magnetic field forming of square and cylindrical magnetic material parts,
+  mainly comprising the main frame, electrical control cabinet, sealed chamber
+  (with antechamber and oxygen analyzer), and touch-screen HMI. Suitable for
+  small-batch, multi-variety magnetic forming with servo electric main cylinder,
+  handwheel-driven electromagnet poles, light-curtain hand protection, and
+  two-hand cycle start safety interlock.
+
+features:
+  - "Main cylinder: electric servo cylinder with digital pressure and position setting (80 kN force, 150 mm stroke)"
+  - "Electromagnet: pole diameter 195 mm, pole tip diameter 100 mm, continuously adjustable gap 30-100 mm, >= 1.8 T at 30 mm gap (drawing note: 2.0 T at 30 mm gap)"
+  - "Electrical control: 380V 3-phase 50Hz input, constant current up to 50 A max, demagnetizing current 0-20 A, SCR + digital trigger, current monitoring to prevent missed orientation"
+  - "Sealed chamber with antechamber, auto lift platform, and oxygen meter; single-operator front glove ports with safety light curtain and two-hand start"
+
+specs:
+  - ["Category", "Experimental Series — Magnetic Field Forming Press"]
+  - ["Main Cylinder", "Electric cylinder | Max force: 80 kN | Stroke: 150 mm"]
+  - ["Electromagnet", "Pole dia. 195 mm | Tip dia. 100 mm | Gap 30-100 mm (adj.)"]
+  - ["Magnetic Field", ">= 1.8 T at 30 mm air gap (layout drawing indicator: 2.0 T at 30 mm gap)"]
+  - ["Orientation & Demag Current", "Constant current max 50 A | Demagnetizing 0-20 A | SCR + digital trigger"]
+  - ["Cycle Time & Power", "10-20 s/mold (adjustable) | Total power <= 45 kW"]
+  - ["Power & Air Supply", "380V (+-10%) 3-phase 50Hz (16 mm2 cable) | Compressed air >= 0.5 MPa"]
+  - ["Layout & Mold Reference", "Main dimensions 2370 x 820 mm / 2265 x 2260 mm (adj. cabinet) | Mold ref. 30 x 40 x 20 mm (1 set per order)"]

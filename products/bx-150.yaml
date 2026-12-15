@@ -1,0 +1,11 @@
+# 示例数据：一个已淘汰的产品
+# 淘汰时不删文件，只把 status 改成 retired，历史资料保留可查。
+
+model: BX-150
+name: Gantry Loader (previous generation)
+status: retired
+retired: 2026-06              # 淘汰时间（备查，不会印出来）
+replaced_by: bx-100           # 被哪个型号替代（备查）
+
+specs:
+  - [Payload, 20 kg]
